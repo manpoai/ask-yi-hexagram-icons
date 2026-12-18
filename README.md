@@ -32,6 +32,14 @@ File names:
 | U+2630–2637 | `trigram-heaven`, `-lake`, `-fire`, `-thunder`, `-wind`, `-water`, `-mountain`, `-earth` |
 | U+268A–268F | `monogram-yang`, `monogram-yin`, `digram-greater-yang`, `digram-lesser-yin`, `digram-lesser-yang`, `digram-greater-yin` |
 
+## Install
+
+```
+npm install ask-yi-hexagram-icons
+```
+
+Or download the ZIP from the [latest release](https://github.com/manpoai/ask-yi-hexagram-icons/releases/latest).
+
 ## Usage
 
 Line icons take the surrounding text colour when inlined:
