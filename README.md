@@ -1,5 +1,7 @@
 # Ask Yi Hexagram Icons
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25368709.svg)](https://doi.org/10.5281/zenodo.25368709) [![npm](https://img.shields.io/npm/v/ask-yi-hexagram-icons)](https://www.npmjs.com/package/ask-yi-hexagram-icons)
+
 All 64 I Ching hexagrams, the 8 trigrams, and the yin/yang monograms and digrams, drawn two ways, plus a web font, **Ask Yi Brush**, that renders the same characters as text.
 
 - **Brush**: the dry-brush stroke used on [askyi.app](https://askyi.app/), single ink colour `#271C0C`.
@@ -39,6 +41,10 @@ npm install ask-yi-hexagram-icons
 ```
 
 Or download the ZIP from the [latest release](https://github.com/manpoai/ask-yi-hexagram-icons/releases/latest).
+
+## Cite
+
+manpo (2026). *Ask Yi Hexagram Icons and the Ask Yi Brush font*. Zenodo. https://doi.org/10.5281/zenodo.25368709
 
 ## Usage
 
