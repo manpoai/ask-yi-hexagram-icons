@@ -1,0 +1,470 @@
+[
+ {
+  "codepoint": "U+2630",
+  "char": "☰",
+  "file": "trigram-heaven",
+  "lines_bottom_up": "111"
+ },
+ {
+  "codepoint": "U+2631",
+  "char": "☱",
+  "file": "trigram-lake",
+  "lines_bottom_up": "110"
+ },
+ {
+  "codepoint": "U+2632",
+  "char": "☲",
+  "file": "trigram-fire",
+  "lines_bottom_up": "101"
+ },
+ {
+  "codepoint": "U+2633",
+  "char": "☳",
+  "file": "trigram-thunder",
+  "lines_bottom_up": "100"
+ },
+ {
+  "codepoint": "U+2634",
+  "char": "☴",
+  "file": "trigram-wind",
+  "lines_bottom_up": "011"
+ },
+ {
+  "codepoint": "U+2635",
+  "char": "☵",
+  "file": "trigram-water",
+  "lines_bottom_up": "010"
+ },
+ {
+  "codepoint": "U+2636",
+  "char": "☶",
+  "file": "trigram-mountain",
+  "lines_bottom_up": "001"
+ },
+ {
+  "codepoint": "U+2637",
+  "char": "☷",
+  "file": "trigram-earth",
+  "lines_bottom_up": "000"
+ },
+ {
+  "codepoint": "U+4DC0",
+  "char": "䷀",
+  "file": "hexagram-01",
+  "lines_bottom_up": "111111"
+ },
+ {
+  "codepoint": "U+4DC1",
+  "char": "䷁",
+  "file": "hexagram-02",
+  "lines_bottom_up": "000000"
+ },
+ {
+  "codepoint": "U+4DC2",
+  "char": "䷂",
+  "file": "hexagram-03",
+  "lines_bottom_up": "100010"
+ },
+ {
+  "codepoint": "U+4DC3",
+  "char": "䷃",
+  "file": "hexagram-04",
+  "lines_bottom_up": "010001"
+ },
+ {
+  "codepoint": "U+4DC4",
+  "char": "䷄",
+  "file": "hexagram-05",
+  "lines_bottom_up": "111010"
+ },
+ {
+  "codepoint": "U+4DC5",
+  "char": "䷅",
+  "file": "hexagram-06",
+  "lines_bottom_up": "010111"
+ },
+ {
+  "codepoint": "U+4DC6",
+  "char": "䷆",
+  "file": "hexagram-07",
+  "lines_bottom_up": "010000"
+ },
+ {
+  "codepoint": "U+4DC7",
+  "char": "䷇",
+  "file": "hexagram-08",
+  "lines_bottom_up": "000010"
+ },
+ {
+  "codepoint": "U+4DC8",
+  "char": "䷈",
+  "file": "hexagram-09",
+  "lines_bottom_up": "111011"
+ },
+ {
+  "codepoint": "U+4DC9",
+  "char": "䷉",
+  "file": "hexagram-10",
+  "lines_bottom_up": "110111"
+ },
+ {
+  "codepoint": "U+4DCA",
+  "char": "䷊",
+  "file": "hexagram-11",
+  "lines_bottom_up": "111000"
+ },
+ {
+  "codepoint": "U+4DCB",
+  "char": "䷋",
+  "file": "hexagram-12",
+  "lines_bottom_up": "000111"
+ },
+ {
+  "codepoint": "U+4DCC",
+  "char": "䷌",
+  "file": "hexagram-13",
+  "lines_bottom_up": "101111"
+ },
+ {
+  "codepoint": "U+4DCD",
+  "char": "䷍",
+  "file": "hexagram-14",
+  "lines_bottom_up": "111101"
+ },
+ {
+  "codepoint": "U+4DCE",
+  "char": "䷎",
+  "file": "hexagram-15",
+  "lines_bottom_up": "001000"
+ },
+ {
+  "codepoint": "U+4DCF",
+  "char": "䷏",
+  "file": "hexagram-16",
+  "lines_bottom_up": "000100"
+ },
+ {
+  "codepoint": "U+4DD0",
+  "char": "䷐",
+  "file": "hexagram-17",
+  "lines_bottom_up": "100110"
+ },
+ {
+  "codepoint": "U+4DD1",
+  "char": "䷑",
+  "file": "hexagram-18",
+  "lines_bottom_up": "011001"
+ },
+ {
+  "codepoint": "U+4DD2",
+  "char": "䷒",
+  "file": "hexagram-19",
+  "lines_bottom_up": "110000"
+ },
+ {
+  "codepoint": "U+4DD3",
+  "char": "䷓",
+  "file": "hexagram-20",
+  "lines_bottom_up": "000011"
+ },
+ {
+  "codepoint": "U+4DD4",
+  "char": "䷔",
+  "file": "hexagram-21",
+  "lines_bottom_up": "100101"
+ },
+ {
+  "codepoint": "U+4DD5",
+  "char": "䷕",
+  "file": "hexagram-22",
+  "lines_bottom_up": "101001"
+ },
+ {
+  "codepoint": "U+4DD6",
+  "char": "䷖",
+  "file": "hexagram-23",
+  "lines_bottom_up": "000001"
+ },
+ {
+  "codepoint": "U+4DD7",
+  "char": "䷗",
+  "file": "hexagram-24",
+  "lines_bottom_up": "100000"
+ },
+ {
+  "codepoint": "U+4DD8",
+  "char": "䷘",
+  "file": "hexagram-25",
+  "lines_bottom_up": "100111"
+ },
+ {
+  "codepoint": "U+4DD9",
+  "char": "䷙",
+  "file": "hexagram-26",
+  "lines_bottom_up": "111001"
+ },
+ {
+  "codepoint": "U+4DDA",
+  "char": "䷚",
+  "file": "hexagram-27",
+  "lines_bottom_up": "100001"
+ },
+ {
+  "codepoint": "U+4DDB",
+  "char": "䷛",
+  "file": "hexagram-28",
+  "lines_bottom_up": "011110"
+ },
+ {
+  "codepoint": "U+4DDC",
+  "char": "䷜",
+  "file": "hexagram-29",
+  "lines_bottom_up": "010010"
+ },
+ {
+  "codepoint": "U+4DDD",
+  "char": "䷝",
+  "file": "hexagram-30",
+  "lines_bottom_up": "101101"
+ },
+ {
+  "codepoint": "U+4DDE",
+  "char": "䷞",
+  "file": "hexagram-31",
+  "lines_bottom_up": "001110"
+ },
+ {
+  "codepoint": "U+4DDF",
+  "char": "䷟",
+  "file": "hexagram-32",
+  "lines_bottom_up": "011100"
+ },
+ {
+  "codepoint": "U+4DE0",
+  "char": "䷠",
+  "file": "hexagram-33",
+  "lines_bottom_up": "001111"
+ },
+ {
+  "codepoint": "U+4DE1",
+  "char": "䷡",
+  "file": "hexagram-34",
+  "lines_bottom_up": "111100"
+ },
+ {
+  "codepoint": "U+4DE2",
+  "char": "䷢",
+  "file": "hexagram-35",
+  "lines_bottom_up": "000101"
+ },
+ {
+  "codepoint": "U+4DE3",
+  "char": "䷣",
+  "file": "hexagram-36",
+  "lines_bottom_up": "101000"
+ },
+ {
+  "codepoint": "U+4DE4",
+  "char": "䷤",
+  "file": "hexagram-37",
+  "lines_bottom_up": "101011"
+ },
+ {
+  "codepoint": "U+4DE5",
+  "char": "䷥",
+  "file": "hexagram-38",
+  "lines_bottom_up": "110101"
+ },
+ {
+  "codepoint": "U+4DE6",
+  "char": "䷦",
+  "file": "hexagram-39",
+  "lines_bottom_up": "001010"
+ },
+ {
+  "codepoint": "U+4DE7",
+  "char": "䷧",
+  "file": "hexagram-40",
+  "lines_bottom_up": "010100"
+ },
+ {
+  "codepoint": "U+4DE8",
+  "char": "䷨",
+  "file": "hexagram-41",
+  "lines_bottom_up": "110001"
+ },
+ {
+  "codepoint": "U+4DE9",
+  "char": "䷩",
+  "file": "hexagram-42",
+  "lines_bottom_up": "100011"
+ },
+ {
+  "codepoint": "U+4DEA",
+  "char": "䷪",
+  "file": "hexagram-43",
+  "lines_bottom_up": "111110"
+ },
+ {
+  "codepoint": "U+4DEB",
+  "char": "䷫",
+  "file": "hexagram-44",
+  "lines_bottom_up": "011111"
+ },
+ {
+  "codepoint": "U+4DEC",
+  "char": "䷬",
+  "file": "hexagram-45",
+  "lines_bottom_up": "000110"
+ },
+ {
+  "codepoint": "U+4DED",
+  "char": "䷭",
+  "file": "hexagram-46",
+  "lines_bottom_up": "011000"
+ },
+ {
+  "codepoint": "U+4DEE",
+  "char": "䷮",
+  "file": "hexagram-47",
+  "lines_bottom_up": "010110"
+ },
+ {
+  "codepoint": "U+4DEF",
+  "char": "䷯",
+  "file": "hexagram-48",
+  "lines_bottom_up": "011010"
+ },
+ {
+  "codepoint": "U+4DF0",
+  "char": "䷰",
+  "file": "hexagram-49",
+  "lines_bottom_up": "101110"
+ },
+ {
+  "codepoint": "U+4DF1",
+  "char": "䷱",
+  "file": "hexagram-50",
+  "lines_bottom_up": "011101"
+ },
+ {
+  "codepoint": "U+4DF2",
+  "char": "䷲",
+  "file": "hexagram-51",
+  "lines_bottom_up": "100100"
+ },
+ {
+  "codepoint": "U+4DF3",
+  "char": "䷳",
+  "file": "hexagram-52",
+  "lines_bottom_up": "001001"
+ },
+ {
+  "codepoint": "U+4DF4",
+  "char": "䷴",
+  "file": "hexagram-53",
+  "lines_bottom_up": "001011"
+ },
+ {
+  "codepoint": "U+4DF5",
+  "char": "䷵",
+  "file": "hexagram-54",
+  "lines_bottom_up": "110100"
+ },
+ {
+  "codepoint": "U+4DF6",
+  "char": "䷶",
+  "file": "hexagram-55",
+  "lines_bottom_up": "101100"
+ },
+ {
+  "codepoint": "U+4DF7",
+  "char": "䷷",
+  "file": "hexagram-56",
+  "lines_bottom_up": "001101"
+ },
+ {
+  "codepoint": "U+4DF8",
+  "char": "䷸",
+  "file": "hexagram-57",
+  "lines_bottom_up": "011011"
+ },
+ {
+  "codepoint": "U+4DF9",
+  "char": "䷹",
+  "file": "hexagram-58",
+  "lines_bottom_up": "110110"
+ },
+ {
+  "codepoint": "U+4DFA",
+  "char": "䷺",
+  "file": "hexagram-59",
+  "lines_bottom_up": "010011"
+ },
+ {
+  "codepoint": "U+4DFB",
+  "char": "䷻",
+  "file": "hexagram-60",
+  "lines_bottom_up": "110010"
+ },
+ {
+  "codepoint": "U+4DFC",
+  "char": "䷼",
+  "file": "hexagram-61",
+  "lines_bottom_up": "110011"
+ },
+ {
+  "codepoint": "U+4DFD",
+  "char": "䷽",
+  "file": "hexagram-62",
+  "lines_bottom_up": "001100"
+ },
+ {
+  "codepoint": "U+4DFE",
+  "char": "䷾",
+  "file": "hexagram-63",
+  "lines_bottom_up": "101010"
+ },
+ {
+  "codepoint": "U+4DFF",
+  "char": "䷿",
+  "file": "hexagram-64",
+  "lines_bottom_up": "010101"
+ },
+ {
+  "codepoint": "U+268A",
+  "char": "⚊",
+  "file": "monogram-yang",
+  "lines_bottom_up": "1"
+ },
+ {
+  "codepoint": "U+268B",
+  "char": "⚋",
+  "file": "monogram-yin",
+  "lines_bottom_up": "0"
+ },
+ {
+  "codepoint": "U+268C",
+  "char": "⚌",
+  "file": "digram-greater-yang",
+  "lines_bottom_up": "11"
+ },
+ {
+  "codepoint": "U+268D",
+  "char": "⚍",
+  "file": "digram-lesser-yin",
+  "lines_bottom_up": "10"
+ },
+ {
+  "codepoint": "U+268E",
+  "char": "⚎",
+  "file": "digram-lesser-yang",
+  "lines_bottom_up": "01"
+ },
+ {
+  "codepoint": "U+268F",
+  "char": "⚏",
+  "file": "digram-greater-yin",
+  "lines_bottom_up": "00"
+ }
+]

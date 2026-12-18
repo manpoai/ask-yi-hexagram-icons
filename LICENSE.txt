@@ -1,0 +1,37 @@
+Ask Yi Hexagram Icons
+Copyright 2026 manpo (askyi.app)
+
+This repository contains material under three licenses.
+
+1. Icons — Creative Commons Attribution 4.0 International (CC BY 4.0)
+   svg/brush/*.svg, svg/line/*.svg, glyphs.json and build/source/askyi-yang-stroke.svg
+   Full text: licenses/CC-BY-4.0.txt
+   https://creativecommons.org/licenses/by/4.0/
+
+   Attribution: "Ask Yi Hexagram Icons by manpo, askyi.app"
+
+2. Font — SIL Open Font License, Version 1.1 (no Reserved Font Name)
+   font/AskYiBrush-Regular.ttf, font/AskYiBrush-Regular.woff2
+   Full text: font/OFL.txt
+   https://openfontlicense.org
+
+3. Build scripts — MIT License
+   build/build.py, build/preview.py
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in
+   all copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
