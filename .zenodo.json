@@ -1,0 +1,30 @@
+{
+  "title": "Ask Yi Hexagram Icons and the Ask Yi Brush font",
+  "upload_type": "image",
+  "image_type": "drawing",
+  "description": "<p>All 64 I Ching hexagrams, the 8 trigrams and the yin/yang monograms and digrams (78 glyphs), each drawn two ways: a dry-brush version in the style of askyi.app and a clean 24×24 line icon that uses currentColor. Also includes Ask Yi Brush, a web font that renders the same Unicode characters (U+4DC0–4DFF, U+2630–2637, U+268A–268F) as text.</p><p>Lines are read from the bottom up; glyphs.json lists every code point with its lines.</p><p>Icons: CC BY 4.0. Font: SIL Open Font License 1.1.</p><p>Credit: Ask Yi Hexagram Icons by manpo, askyi.app. https://askyi.app</p>",
+  "creators": [
+    {
+      "name": "manpo"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "1.0.0",
+  "keywords": [
+    "I Ching",
+    "Yijing",
+    "hexagram",
+    "trigram",
+    "icons",
+    "SVG",
+    "font",
+    "Unicode"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://askyi.app/",
+      "relation": "isSupplementTo"
+    }
+  ]
+}
