@@ -8,7 +8,7 @@ All 64 I Ching hexagrams, the 8 trigrams, and the yin/yang monograms and digrams
 - **Line**: a clean 24 × 24 icon on the pixel grid, using `currentColor` only.
 - **Ask Yi Brush font**: TTF + WOFF2 covering U+4DC0–4DFF, U+2630–2637 and U+268A–268F.
 
-Open `index.html` for the full specimen.
+Browse, copy and download every icon at **[askyi.app/i-ching-hexagram-icons](https://askyi.app/i-ching-hexagram-icons/)**, or open `index.html` for the full specimen.
 
 ## Reading order
 

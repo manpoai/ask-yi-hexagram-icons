@@ -10,7 +10,7 @@
   ],
   "license": "cc-by-4.0",
   "access_right": "open",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "keywords": [
     "I Ching",
     "Yijing",
@@ -22,6 +22,10 @@
     "Unicode"
   ],
   "related_identifiers": [
+    {
+      "identifier": "https://askyi.app/i-ching-hexagram-icons/",
+      "relation": "isDocumentedBy"
+    },
     {
       "identifier": "https://askyi.app/",
       "relation": "isSupplementTo"
